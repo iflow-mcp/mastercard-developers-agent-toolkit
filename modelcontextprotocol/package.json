@@ -1,11 +1,13 @@
 {
   "version": "0.1.3",
-  "name": "@mastercard/developers-mcp",
+  "name": "@iflow-mcp/mastercard-developers-mcp",
   "homepage": "https://github.com/mastercard/developers-agent-toolkit/tree/main/modelcontextprotocol",
   "description": "MCP server for Mastercard Developers Platform",
   "author": "Mastercard",
   "license": "MIT",
-  "bin": "dist/index.js",
+  "bin": {
+    "iflow-mcp_mastercard-developers-mcp": "dist/index.js"
+  },
   "files": [
     "dist/index.js",
     "LICENSE",
